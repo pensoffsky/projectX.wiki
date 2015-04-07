@@ -1,5 +1,3 @@
-wiki
-
 * Requests properties
  * add description as text
  * add tag predefined or free text?
@@ -17,7 +15,12 @@ wiki
  * complete implementation (more Properties, more operations)
  * add jsonPath validation
  * add xmlpath validation
+* Testrun
+ * add view for assertion result
+ * 
 * Misc
  * fix global constants (maybe like the helper.js file)
- * enable cozy mode
+ * enable cozy mode and fix layout issues on request screen
+ * think about auto save and auto load and when to save what concept
+ * performance of request. sap-statistics
 
