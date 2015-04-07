@@ -9,10 +9,15 @@ wiki
   * make sure they are used on request screen and testrun screen
 * RequestScreen
  * implement request headers like the assertion fragment (Steffen)
- * 
+ * optimize layout and controls (Steffen)
+ * show status of response e.g 200 / 404
+ * (low) add history for single request (not persisted)
+ * add input field for description
 * Assertions
  * complete implementation (more Properties, more operations)
  * add jsonPath validation
  * add xmlpath validation
-
+* Misc
+ * fix global constants (maybe like the helper.js file)
+ * enable cozy mode
 
