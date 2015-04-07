@@ -16,8 +16,8 @@
  * add jsonPath validation
  * add xmlpath validation
 * Testrun
- * add view for assertion result
- * 
+ * ~~add view for assertion result~~
+ * show detailed assertion results?
 * Misc
  * fix global constants (maybe like the helper.js file)
  * enable cozy mode and fix layout issues on request screen
