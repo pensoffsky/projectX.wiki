@@ -12,9 +12,9 @@
  * (low) add history for single request (not persisted)
  * add input field for description
 * Assertions
- * complete implementation (more Properties, more operations)
- * add jsonPath validation
- * add xmlpath validation
+ * ~~complete implementation (more Properties, more operations)~~
+ * ~~add jsonPath validation~~
+ * add xmlpath validation, in progress...
 * Testrun
  * ~~add view for assertion result~~
  * show detailed assertion results?
