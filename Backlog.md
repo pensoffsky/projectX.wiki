@@ -20,7 +20,8 @@
  * show detailed assertion results?
 * Misc
  * fix global constants (maybe like the helper.js file)
- * enable cozy mode and fix layout issues on request screen
+ * ~~enable cozy mode~~
+ * and fix layout issues on request screen
  * think about auto save and auto load and when to save what concept
  * performance of request. sap-statistics
 
