@@ -24,4 +24,5 @@
  * and fix layout issues on request screen
  * think about auto save and auto load and when to save what concept
  * performance of request. sap-statistics
+ * when creating a new request set the service URL as request url
 
